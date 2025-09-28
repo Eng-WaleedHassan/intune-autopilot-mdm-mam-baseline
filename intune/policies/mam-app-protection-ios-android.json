@@ -1,0 +1,27 @@
+{
+  "displayName": "MAM-BYOD-CorporateDataProtection",
+  "description": "Prevents corporate data leakage on unmanaged iOS/Android devices via Intune App Protection.",
+  "protectedApps": [
+    "com.microsoft.Office.Outlook",
+    "com.microsoft.skype.teams",
+    "com.microsoft.skydrive",
+    "com.microsoft.sharepoint"
+  ],
+  "dataProtection": {
+    "organizationalCredentialsRequired": true,
+    "allowedOutboundDataTransferDestinations": "managedApps",
+    "allowedInboundDataTransferSources": "managedApps",
+    "allowedOutboundClipboardSharingLevel": "managedAppsWithPasteIn",
+    "printBlocked": true,
+    "saveAsBlocked": true,
+    "screenCaptureBlocked": true
+  },
+  "accessRequirements": {
+    "pinRequired": true,
+    "minimumPinLength": 6,
+    "simplePinBlocked": true,
+    "fingerprintBlocked": false,
+    "periodOfflineBeforeAccessCheckMinutes": 720,
+    "periodOfflineBeforeWipeIsEnforcedDays": 30
+  }
+}

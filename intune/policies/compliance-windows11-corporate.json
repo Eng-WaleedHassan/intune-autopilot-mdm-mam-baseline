@@ -1,0 +1,24 @@
+{
+  "displayName": "COMP-Win11-Corporate-Baseline",
+  "description": "Enforces TPM 2.0, Secure Boot, BitLocker, Firewall, and Defender real-time protection.",
+  "scheduledActionsForRule": [
+    {
+      "ruleName": "PasswordRequired",
+      "scheduledActionConfigurations": [
+        {
+          "actionType": "block",
+          "gracePeriodHours": 24,
+          "notificationTemplateId": ""
+        }
+      ]
+    }
+  ],
+  "bitLockerEnabled": true,
+  "secureBootEnabled": true,
+  "codeIntegrityEnabled": true,
+  "tpmRequired": true,
+  "firewallEnabled": true,
+  "defenderEnabled": true,
+  "rtpEnabled": true,
+  "osMinimumVersion": "10.0.22621"
+}

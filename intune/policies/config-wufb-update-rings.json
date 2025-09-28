@@ -1,0 +1,31 @@
+{
+  "rings": [
+    {
+      "displayName": "WUfB-Ring0-Pilot-IT",
+      "qualityUpdatesDeferralPeriodInDays": 0,
+      "featureUpdatesDeferralPeriodInDays": 7,
+      "deadlineForQualityUpdatesInDays": 3,
+      "deadlineGracePeriodInDays": 1,
+      "automaticUpdateMode": "autoInstallAndRebootAtMaintenanceTime",
+      "driversExcluded": false
+    },
+    {
+      "displayName": "WUfB-Ring1-Broad-Corporate",
+      "qualityUpdatesDeferralPeriodInDays": 7,
+      "featureUpdatesDeferralPeriodInDays": 30,
+      "deadlineForQualityUpdatesInDays": 5,
+      "deadlineGracePeriodInDays": 2,
+      "automaticUpdateMode": "autoInstallAtMaintenanceTime",
+      "driversExcluded": false
+    },
+    {
+      "displayName": "WUfB-Ring2-Critical-Finance-Exec",
+      "qualityUpdatesDeferralPeriodInDays": 14,
+      "featureUpdatesDeferralPeriodInDays": 60,
+      "deadlineForQualityUpdatesInDays": 7,
+      "deadlineGracePeriodInDays": 2,
+      "automaticUpdateMode": "notifyDownload",
+      "driversExcluded": true
+    }
+  ]
+}

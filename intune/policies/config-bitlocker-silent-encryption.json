@@ -1,0 +1,11 @@
+{
+  "displayName": "CONF-Win11-BitLocker-Silent-XTSAES256",
+  "description": "Silently encrypts OS drive with XTS-AES-256 and requires Entra ID recovery key backup before encryption starts.",
+  "encryptionMethod": "xtsAes256",
+  "requireDeviceEncryption": true,
+  "allowWarningForOtherDiskEncryption": false,
+  "allowStandardUserEncryption": true,
+  "recoveryKeyRotation": "enabledForAzureAdAndHybridJoinedDevices",
+  "saveRecoveryKeyToEntraId": true,
+  "hidePromptAboutThirdPartyEncryption": true
+}

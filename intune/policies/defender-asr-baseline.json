@@ -1,0 +1,46 @@
+{
+  "displayName": "SEC-Defender-ASR-Enterprise-Baseline",
+  "modeLegend": {
+    "0": "Disabled",
+    "1": "Block",
+    "2": "Audit",
+    "6": "Warn"
+  },
+  "rules": [
+    {
+      "id": "BE9BA2D9-53EA-4CDC-84E5-9B1EEEE46550",
+      "name": "Block executable content from email client and webmail",
+      "mode": 1
+    },
+    {
+      "id": "D4F940AB-401B-4EFC-AADC-AD5F3C50688A",
+      "name": "Block all Office applications from creating child processes",
+      "mode": 2
+    },
+    {
+      "id": "3B576869-A4EC-4529-8536-B80A7769E899",
+      "name": "Block Office applications from creating executable content",
+      "mode": 1
+    },
+    {
+      "id": "75668C1F-73B5-4CF0-BB93-3ECF5CB7CC84",
+      "name": "Block Office applications from injecting code into other processes",
+      "mode": 1
+    },
+    {
+      "id": "D3E037E1-3EB8-44C8-A9BB-90E1051D0520",
+      "name": "Block JavaScript or VBScript from launching downloaded executable content",
+      "mode": 1
+    },
+    {
+      "id": "9E6C4E1F-7D60-472F-BA1A-A39EF669E4B2",
+      "name": "Block credential stealing from Windows LSASS",
+      "mode": 1
+    },
+    {
+      "id": "B2B3F03D-6A65-4F7B-A9C7-1C7EF74A9BA4",
+      "name": "Block untrusted and unsigned processes that run from USB",
+      "mode": 2
+    }
+  ]
+}
