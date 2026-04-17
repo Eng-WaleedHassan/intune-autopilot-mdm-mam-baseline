@@ -1,0 +1,47 @@
+{
+  "organization": "Enterprise M365 Governance",
+  "sensitivityLabels": [
+    {
+      "name": "Public",
+      "encryption": false,
+      "watermark": false,
+      "externalSharing": "Allowed"
+    },
+    {
+      "name": "Internal",
+      "encryption": false,
+      "watermark": false,
+      "externalSharing": "AuthenticatedOrgOnly"
+    },
+    {
+      "name": "Confidential - Finance & HR",
+      "encryption": true,
+      "watermark": true,
+      "externalSharing": "BlockedWithOverrideJustification"
+    },
+    {
+      "name": "Highly Confidential - Executive",
+      "encryption": true,
+      "watermark": true,
+      "externalSharing": "StrictlyBlocked"
+    }
+  ],
+  "dlpPolicies": [
+    {
+      "name": "DLP-Block-Bulk-PII-External",
+      "locations": [
+        "Exchange",
+        "SharePoint",
+        "OneDrive",
+        "Teams"
+      ],
+      "sensitiveInfoTypes": [
+        "National ID",
+        "IBAN",
+        "Credit Card Number"
+      ],
+      "instanceCountThreshold": 5,
+      "action": "BlockExternalWithIncidentReport"
+    }
+  ]
+}

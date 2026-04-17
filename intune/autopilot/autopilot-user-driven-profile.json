@@ -1,0 +1,15 @@
+{
+  "displayName": "AP-Windows11-UserDriven-EntraJoined",
+  "description": "Standard corporate Windows 11 Autopilot profile with standard user privilege and standardized naming.",
+  "deviceNameTemplate": "CORP-%SERIAL%",
+  "language": "en-US",
+  "extractHardwareHash": true,
+  "outOfBoxExperienceSettings": {
+    "hidePrivacySettings": true,
+    "hideEULA": true,
+    "userType": "standard",
+    "deviceUsageType": "singleUser",
+    "skipKeyboardSelectionPage": true,
+    "hideEscapeLink": true
+  }
+}
